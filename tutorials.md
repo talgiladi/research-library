@@ -93,3 +93,7 @@ Tutorial and how-it-works links collected from Ada digests (append only).
 - https://app.therundown.ai/guides/microsoft-copilot-home-code-autopilot
 - https://www.youtube.com/watch?v=7XjqOspstw4
 - https://app.therundown.ai/guides/google-gemini-tasks-black-friday
+- https://www.youtube.com/watch?v=QTgEHpk5rik
+- https://app.therundown.ai/guides/n8n-nod-personal-agent
+- https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
+- https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html
