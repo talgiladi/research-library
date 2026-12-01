@@ -97,3 +97,12 @@ Tutorial and how-it-works links collected from Ada digests (append only).
 - https://app.therundown.ai/guides/n8n-nod-personal-agent
 - https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
 - https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html
+- https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline
+- https://app.therundown.ai/guides/claude-ship-review-fix-approve
+- https://www.youtube.com/watch?v=iDUhGEwyFIo
+- https://www.nijho.lt/post/designing-functions-for-ai/
+- https://pengandy.com/blog/2026/evals/
+- https://flaviocopes.com/google-ai-account-bans/
+- https://www.chatprd.ai/how-i-ai/workflows/create-a-funny-short-from-a-long-form-recording
+- https://www.chatprd.ai/how-i-ai/workflows/generate-a-product-launch-video-from-a-changelog
+- https://www.chatprd.ai/how-i-ai/workflows/create-a-weekly-animated-podcast-from-a-blog-post
