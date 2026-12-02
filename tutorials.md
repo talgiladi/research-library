@@ -106,3 +106,11 @@ Tutorial and how-it-works links collected from Ada digests (append only).
 - https://www.chatprd.ai/how-i-ai/workflows/create-a-funny-short-from-a-long-form-recording
 - https://www.chatprd.ai/how-i-ai/workflows/generate-a-product-launch-video-from-a-changelog
 - https://www.chatprd.ai/how-i-ai/workflows/create-a-weekly-animated-podcast-from-a-blog-post
+- https://code.claude.com/docs/en/claude-security
+- https://www.youtube.com/watch?v=go8vN83DwHc
+- https://www.youtube.com/watch?v=vlfCjWuv4es
+- https://inspect.aisi.org.uk/
+- https://www.youtube.com/watch?v=9hCAned-AT8
+- https://www.decodingai.com/p/inngest-vs-langchain-coding-agents-benchmark
+- https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/
+- https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search
