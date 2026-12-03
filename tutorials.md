@@ -114,3 +114,10 @@ Tutorial and how-it-works links collected from Ada digests (append only).
 - https://www.decodingai.com/p/inngest-vs-langchain-coding-agents-benchmark
 - https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/
 - https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search
+- https://huggingface.co/blog/jeffboudier/open-model-cyber-defense
+- https://blog.bytebytego.com/p/how-llms-see-a-picture
+- https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/
+- https://georgianailab.substack.com/p/the-state-of-post-training-systems
+- https://app.therundown.ai/guides/test-a-hard-email-before-you-send-it
+- https://www.youtube.com/watch?v=tPkrKJ923aU
+- https://www.youtube.com/watch?v=sU9MW8Ycq2M
