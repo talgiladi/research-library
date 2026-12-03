@@ -111,7 +111,6 @@ Tutorial and how-it-works links collected from Ada digests (append only).
 - https://www.youtube.com/watch?v=vlfCjWuv4es
 - https://inspect.aisi.org.uk/
 - https://www.youtube.com/watch?v=9hCAned-AT8
-- https://www.decodingai.com/p/inngest-vs-langchain-coding-agents-benchmark
 - https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/
 - https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search
 - https://huggingface.co/blog/jeffboudier/open-model-cyber-defense
