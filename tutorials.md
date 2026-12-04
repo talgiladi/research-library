@@ -120,3 +120,9 @@ Tutorial and how-it-works links collected from Ada digests (append only).
 - https://app.therundown.ai/guides/test-a-hard-email-before-you-send-it
 - https://www.youtube.com/watch?v=tPkrKJ923aU
 - https://www.youtube.com/watch?v=sU9MW8Ycq2M
+- https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/
+- https://ben.balter.com/2026/10/26/documentation-quality-is-ai-quality/
+- https://www.deeplearning.ai/courses/agent-harness-engineering
+- https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap
+- https://app.therundown.ai/guides/build-a-hiring-kit-with-ai
+- https://devin.ai/blog/devin-gets-a-gpu
