@@ -126,3 +126,9 @@ Tutorial and how-it-works links collected from Ada digests (append only).
 - https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap
 - https://app.therundown.ai/guides/build-a-hiring-kit-with-ai
 - https://devin.ai/blog/devin-gets-a-gpu
+- https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic
+- https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer
+- https://www.youtube.com/watch?v=hUCn9ZnXujQ
+- https://www.youtube.com/watch?v=KizdxBMZ6FE
+- https://app.therundown.ai/guides/turn-survey-comments-into-a-chart-with-ai
+- https://trailofbits.com/skills/property-based-testing/
