@@ -132,3 +132,8 @@ Tutorial and how-it-works links collected from Ada digests (append only).
 - https://www.youtube.com/watch?v=KizdxBMZ6FE
 - https://app.therundown.ai/guides/turn-survey-comments-into-a-chart-with-ai
 - https://trailofbits.com/skills/property-based-testing/
+- https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how
+- https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+- https://simonwillison.net/2026/Dec/7/llm/
+- https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches
+- https://app.therundown.ai/guides/microsoft-copilot-which-version-you-have-at-work
