@@ -137,3 +137,6 @@ Tutorial and how-it-works links collected from Ada digests (append only).
 - https://simonwillison.net/2026/Dec/7/llm/
 - https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches
 - https://app.therundown.ai/guides/microsoft-copilot-which-version-you-have-at-work
+- https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger
+- https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
+- https://devin.ai/blog/red-teaming
