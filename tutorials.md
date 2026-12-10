@@ -140,3 +140,7 @@ Tutorial and how-it-works links collected from Ada digests (append only).
 - https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger
 - https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
 - https://devin.ai/blog/red-teaming
+- https://claude.dev/blog/unhobbling-agent-harnesses/
+- https://huggingface.co/blog/harness-adapters-for-all
+- https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana
+- https://simonwillison.net/2026/Dec/9/running-local-llms/
