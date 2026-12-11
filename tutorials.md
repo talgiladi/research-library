@@ -144,3 +144,8 @@ Tutorial and how-it-works links collected from Ada digests (append only).
 - https://huggingface.co/blog/harness-adapters-for-all
 - https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana
 - https://simonwillison.net/2026/Dec/9/running-local-llms/
+- https://github.com/anthropics/claude-code-action/blob/main/docs/solutions.md
+- https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools
+- https://huggingface.co/blog/recall-eval
+- https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email
+- https://tinker-docs.thinkingmachines.ai/tinker/serving/quickstart/
