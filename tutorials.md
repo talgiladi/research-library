@@ -149,3 +149,7 @@ Tutorial and how-it-works links collected from Ada digests (append only).
 - https://huggingface.co/blog/recall-eval
 - https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email
 - https://tinker-docs.thinkingmachines.ai/tinker/serving/quickstart/
+- https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/
+- https://developers.openai.com/api/docs/guides/persistent-reasoning
+- https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/
+- https://www.youtube.com/watch?v=3t8vW4eu6eM
