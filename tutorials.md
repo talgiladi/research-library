@@ -153,3 +153,4 @@ Tutorial and how-it-works links collected from Ada digests (append only).
 - https://developers.openai.com/api/docs/guides/persistent-reasoning
 - https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/
 - https://www.youtube.com/watch?v=3t8vW4eu6eM
+- https://shot-scraper.datasette.io/en/stable/video.html
