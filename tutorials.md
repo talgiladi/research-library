@@ -154,3 +154,8 @@ Tutorial and how-it-works links collected from Ada digests (append only).
 - https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/
 - https://www.youtube.com/watch?v=3t8vW4eu6eM
 - https://shot-scraper.datasette.io/en/stable/video.html
+- https://www.chatprd.ai/how-i-ai/workflows/automate-front-end-qa-testing-for-a-preview-deployment-using-an-ai-agent
+- https://www.chatprd.ai/how-i-ai/workflows/create-interactive-painterly-animations-using-ai-and-blender
+- https://www.chatprd.ai/how-i-ai/workflows/query-your-company-s-ai-adoption-data-using-a-custom-claude-connector
+- https://github.com/mksglu/context-mode
+- https://developers.openai.com/api/docs/guides/latest-model#gpt-6.3-astra-prompting-best-practices
