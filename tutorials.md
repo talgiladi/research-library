@@ -159,3 +159,7 @@ Tutorial and how-it-works links collected from Ada digests (append only).
 - https://www.chatprd.ai/how-i-ai/workflows/query-your-company-s-ai-adoption-data-using-a-custom-claude-connector
 - https://github.com/mksglu/context-mode
 - https://developers.openai.com/api/docs/guides/latest-model#gpt-6.3-astra-prompting-best-practices
+- https://www.decodingai.com/p/how-to-evaluate-a-vector-database
+- https://code.claude.com/docs/en/eval-builder
+- https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac
+- https://research.meta.ai/blog/code-proof-for-everybody
