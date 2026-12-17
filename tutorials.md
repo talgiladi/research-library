@@ -163,3 +163,6 @@ Tutorial and how-it-works links collected from Ada digests (append only).
 - https://code.claude.com/docs/en/eval-builder
 - https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac
 - https://research.meta.ai/blog/code-proof-for-everybody
+- https://docs.factory.com/workstreams/overview
+- https://docs.devin.ai/work-with-devin/bots/outcomes
+- https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/
