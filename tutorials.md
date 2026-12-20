@@ -169,3 +169,4 @@ Tutorial and how-it-works links collected from Ada digests (append only).
 - https://claude.dev/blog/rethinking-claude-code-best-practices/
 - https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents
 - https://sadhikamalladi.github.io/blog/2026/12/16/end-to-end-scaling/
+- https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families
