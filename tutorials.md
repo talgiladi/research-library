@@ -172,3 +172,5 @@ Tutorial and how-it-works links collected from Ada digests (append only).
 - https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families
 - https://github.com/StarKnightt/world-taste
 - https://learn.chatgpt.com/docs/long-running-work
+- https://www.langchain.com/blog/building-persistent-agents
+- https://www.youtube.com/watch?v=xFBAekrNIPs
