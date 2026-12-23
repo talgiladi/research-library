@@ -174,3 +174,6 @@ Tutorial and how-it-works links collected from Ada digests (append only).
 - https://learn.chatgpt.com/docs/long-running-work
 - https://www.langchain.com/blog/building-persistent-agents
 - https://www.youtube.com/watch?v=xFBAekrNIPs
+- https://www.decodingai.com/p/failure-patterns-in-ai-traces
+- https://blog.bytebytego.com/p/how-to-make-a-stronger-model-by-stitching
+- https://claude.dev/blog/getting-the-most-out-of-opus-5-6/
