@@ -177,3 +177,4 @@ Tutorial and how-it-works links collected from Ada digests (append only).
 - https://www.decodingai.com/p/failure-patterns-in-ai-traces
 - https://blog.bytebytego.com/p/how-to-make-a-stronger-model-by-stitching
 - https://claude.dev/blog/getting-the-most-out-of-opus-5-6/
+- https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review
