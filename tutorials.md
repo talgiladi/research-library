@@ -180,3 +180,5 @@ Tutorial and how-it-works links collected from Ada digests (append only).
 - https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review
 - https://benenewton.com/blog/call-mcp-server-from-server-code
 - https://www.dewanahmed.com/sandboxes-permission-model/
+- https://www.chatprd.ai/how-i-ai/how-loom-rebuilt-native-mac-app-ai-native-team
+- https://antigravity.google/docs/apps
