@@ -182,3 +182,5 @@ Tutorial and how-it-works links collected from Ada digests (append only).
 - https://www.dewanahmed.com/sandboxes-permission-model/
 - https://www.chatprd.ai/how-i-ai/how-loom-rebuilt-native-mac-app-ai-native-team
 - https://antigravity.google/docs/apps
+- https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview
+- https://app.therundown.ai/guides/explain-a-confusing-business-metric-with-ai
