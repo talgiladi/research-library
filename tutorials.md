@@ -184,3 +184,11 @@ Tutorial and how-it-works links collected from Ada digests (append only).
 - https://antigravity.google/docs/apps
 - https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview
 - https://app.therundown.ai/guides/explain-a-confusing-business-metric-with-ai
+- https://app.therundown.ai/guides/turn-work-notes-into-a-year-end-self-review-with-ai
+- https://www.superhuman.ai/p/google-gets-hacked-in-first-ai-theft-of-its-kind
+- https://www.youtube.com/watch?v=kb2Z0mZryNI
+- https://archive.codenewsletter.ai/2138010573598032078
+- https://www.alexghr.me/blog/coding-agent-identity
+- https://rerun.com/blog/counterfactual-learning
+- https://lukasschwab.me/blog/gen/pass-at-k.html
+- https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to
