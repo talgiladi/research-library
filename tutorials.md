@@ -192,3 +192,6 @@ Tutorial and how-it-works links collected from Ada digests (append only).
 - https://rerun.com/blog/counterfactual-learning
 - https://lukasschwab.me/blog/gen/pass-at-k.html
 - https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to
+- https://app.therundown.ai/guides/run-a-whole-project-with-ai
+- https://www.superhuman.ai/p/anthropic-s-week-goes-from-bad-to-worse
+- https://flaviocopes.com/research-visuals
